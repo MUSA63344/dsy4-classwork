@@ -1,7 +1,13 @@
-FROM node:18-alpine
-WORKDIR /app
-COPY package*.json ./
+FROM node:18-alpine(last push 6 months ago)
+
+WORKDIR /APP
+
+COPY package.json
+
 RUN npm install
-COPY . .
+
+copy..
+
 EXPOSE 3000
-CMD ["npm", "start"]
+
+CMD {"node", "server.js"}

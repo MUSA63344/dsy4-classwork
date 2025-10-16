@@ -1,4 +1,7 @@
 FROM nginx:alpine
-COPY index.html /usr/share/nginx/html/index.html
-COPY nginx.conf /etc/nginx/nginx.conf
+
+COPY index.html /share/nginx/index.html
+
+copy nginx.conf /etc/nginx/gnix.conf
+
 EXPOSE 80
